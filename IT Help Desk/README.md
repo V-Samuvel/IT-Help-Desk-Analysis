@@ -16,12 +16,7 @@ and evaluate help desk performance.
 
 ## Dashboard Preview
 
-![IT Help Desk Analysis Dashboard](Spec.PNG)
-
-> **Image path:** This README expects `Screenshort (1).webp` to be stored
-> in the same repository folder as this README. If you store the image
-> in a `Screenshort` folder, change the path to
-> `Screenshort/Spec.PNG`.
+![IT Help Desk Analysis Dashboard](Screenshort/Spec.PNG)
 
 ## Key Performance Indicators (KPIs)
 
