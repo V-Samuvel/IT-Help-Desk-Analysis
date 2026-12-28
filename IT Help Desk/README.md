@@ -14,9 +14,10 @@ Using Microsoft Power BI, this project transforms raw IT ticket data
 into interactive visualizations that help identify operational trends
 and evaluate help desk performance.
 
+
 ## Dashboard Preview
 
-![IT Help Desk Analysis Dashboard](IT%20Help%20Desk/Screenshot/Spec.PNG)
+![IT Help Desk Analysis Dashboard](https://raw.githubusercontent.com/V-Samuel/IT-Help-Desk-Analysis/main/IT%20Help%20Desk/Screenshot/Spec.PNG)
 
 ## Key Performance Indicators (KPIs)
 
