@@ -16,7 +16,7 @@ and evaluate help desk performance.
 
 ## Dashboard Preview
 
-![IT Help Desk Analysis Dashboard](ScreenshortSpec.png)
+![IT Help Desk Analysis Dashboard](ScreenshortSpec.PNG)
 
 > **Image path:** This README expects `Screenshot (1).webp` to be stored
 > in the same repository folder as this README. If you store the image
