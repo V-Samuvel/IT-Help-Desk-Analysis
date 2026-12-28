@@ -16,7 +16,7 @@ and evaluate help desk performance.
 
 ## Dashboard Preview
 
-![IT Help Desk Analysis Dashboard](Screenshot/Spec.PNG)
+![IT Help Desk Analysis Dashboard](IT%20Help%20Desk/Screenshot/Spec.PNG)
 
 ## Key Performance Indicators (KPIs)
 
