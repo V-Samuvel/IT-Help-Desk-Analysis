@@ -5,7 +5,7 @@ An interactive Power BI dashboard designed to analyze IT support tickets, user r
 
 ## Dashboard Preview
 
-![IT Help Desk Analysis Dashboard](IT%20Help%20Desk/Screenshot/Spec.PNG)
+![IT Help Desk Analysis Dashboard](IT%20Help%20Desk/Screenshort/Spec.PNG)
 
 ## Project Overview
 
