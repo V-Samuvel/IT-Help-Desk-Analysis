@@ -54,7 +54,15 @@ This project focuses on analyzing IT Help Desk operations using Microsoft Power 
   `IT-Help-Desk.xlsx`     Excel dataset
   `Screenshot (1).webp`   Dashboard preview
   
-## Author
+## 👨‍💻 Author
 
-**Samuvel V**
+**Samuvel Vincent**
+
+Aspiring Data Analyst
+
+**Skills:** Power BI | SQL | Excel | Python | Data Analytics
+
+---
+
+## ⭐ If you found this project helpful, consider giving it a star!
 
