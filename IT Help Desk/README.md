@@ -105,13 +105,14 @@ Against - Ticket Type - Severity - Priority - Days Open - Satisfaction
 -   Analyze user satisfaction.
 -   Support better IT service management through data-driven decisions.
 
-## Author
+## 👨‍💻 Author
 
-**Samuvel V**
+**Samuvel Vincent**
 
-Power BI \| Data Analytics \| Excel
+Aspiring Data Analyst
 
-------------------------------------------------------------------------
+**Skills:** Power BI | SQL | Excel | Python | Data Analytics
 
-*This project demonstrates the use of Power BI to transform IT help desk
-data into meaningful operational insights.*
+---
+
+## ⭐ If you found this project helpful, consider giving it a star!
