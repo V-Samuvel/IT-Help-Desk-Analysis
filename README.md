@@ -48,9 +48,12 @@ This project focuses on analyzing IT Help Desk operations using Microsoft Power 
 
 ## Project Files
 
-- [Power BI Dashboard](IT%20Help%20Desk/IT-Help-Desk.pbix)
-- [Project Folder](IT%20Help%20Desk/)
-
+  File                    Description
+  ----------------------- --------------------
+  `IT-Help-Desk.pbix`     Power BI dashboard
+  `IT-Help-Desk.xlsx`     Excel dataset
+  `Screenshot (1).webp`   Dashboard preview
+  
 ## Author
 
 **Samuvel V**
